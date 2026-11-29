@@ -2,7 +2,7 @@
 
 **Application :** EEF Apps (application Reddit/Devvit de la communauté r/EntreprendreEnFrance)
 **Responsable :** l'équipe de modération de r/EntreprendreEnFrance
-**Dernière mise à jour :** 29 novembre 2026
+**Dernière mise à jour :** 30 novembre 2026
 
 ## 1. Données traitées
 
@@ -41,12 +41,14 @@ Les données servent uniquement au fonctionnement communautaire de l'app : la vi
 - Le profil s'affiche dans l'app à côté du pseudo. Le niveau peut apparaître dans le flair du membre sur Reddit.
 - **La page d'un projet** est visible par tous les utilisateurs de l'app : nom, logo, photo, description, site, porteurs et cofondateurs, stade déclaré par le membre, parcours (quêtes, pitchs, présentations, étapes franchies, changements de stade), actualités, et la liste nominative de ses soutiens et des membres qui l'ont aidé (pseudos et avatars Reddit). Les projets apparaissent aussi sur l'accueil de l'app et sur sa carte dans le fil du subreddit.
 - Un projet clôturé reste lisible dans les projets archivés, avec sa raison de clôture si le porteur l'a donnée. Un projet masqué par son porteur n'est plus visible que par ses porteurs et les modérateurs.
+- L'auteur d'une quête qui n'a pas encore nommé son projet a une page provisoire, « Le projet de u/pseudo », avec sa quête et ses soutiens : il peut la nommer, la masquer ou la supprimer comme tout projet. Un membre qui a masqué son profil n'en a pas.
 - Les pistes et les sondages sont publiés sur Reddit, au nom du membre, comme n'importe quel commentaire ; les actualités publiées, comme n'importe quel post.
 - La page Communauté montre des statistiques de la communauté (des totaux qui ne nomment personne, et les avatars de quelques membres actifs de la semaine) et les pistes retenues par les auteurs des quêtes : pseudo de leur auteur, texte et projet aidé.
 - La description modifiée et l'image d'une quête ne s'affichent que dans l'app.
 - **Export des sondages :** l'auteur d'un sondage et les modérateurs peuvent exporter les réponses, avec pour chaque votant son pseudo, son secteur, ses compétences et sa région. Le formulaire du profil et un avertissement avant le vote le rappellent.
 - **Top du mois :** chaque jeudi et le 1er du mois, l'app publie sur le sub un post avec les 3 membres en tête du classement : pseudo, points et activité (la boîte et le secteur de leur profil, sinon un résumé de leur activité sur le sub). Un membre qui masque son profil n'a pas d'activité affichée.
 - L'auteur d'une quête non clôturée reçoit des rappels par modmail ; les modérateurs peuvent ensuite la clôturer.
+- Les modérateurs activent ou coupent, depuis l'app, les posts et les messages automatiques (rappels des quêtes, message au leader et au champion du mois) et en règlent le jour et la fréquence.
 
 ## 4. Base légale
 

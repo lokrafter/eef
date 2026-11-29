@@ -2,7 +2,7 @@
 
 **Application :** EEF Apps (application Reddit/Devvit de la communauté r/EntreprendreEnFrance)
 **Éditeur :** l'équipe de modération de r/EntreprendreEnFrance
-**Dernière mise à jour :** 29 novembre 2026
+**Dernière mise à jour :** 30 novembre 2026
 
 ## 1. Objet
 
@@ -17,7 +17,7 @@ En utilisant l'application, vous acceptez les présentes conditions ainsi que le
 L'application propose des fonctionnalités communautaires :
 
 - **les quêtes :** un post au flair « Que devrais-je faire ? » devient une quête ; les membres y proposent des pistes, et l'auteur retient celles qui l'ont aidé à la clôture ;
-- **la vitrine des projets :** la page de chaque projet d'un membre (nom, logo, description, stade déclaré), son parcours (quêtes, pitchs, présentations, étapes franchies), ses actualités, ses soutiens et les membres qui l'ont aidé ; un membre peut porter plusieurs projets, inviter des cofondateurs, clôturer un projet (il rejoint les projets archivés), le masquer ou le supprimer ;
+- **la vitrine des projets :** la page de chaque projet d'un membre (nom, logo, description, stade déclaré), son parcours (quêtes, pitchs, présentations, étapes franchies), ses actualités, ses soutiens et les membres qui l'ont aidé ; un membre peut porter plusieurs projets, inviter des cofondateurs, clôturer un projet (il rejoint les projets archivés), le masquer ou le supprimer ; l'auteur d'une quête qui n'a pas encore nommé son projet a une page provisoire « Le projet de u/pseudo », qu'il nomme quand il le souhaite ;
 - **les sondages et études de marché ;**
 - **le profil du membre ;**
 - des classements d'activité, des points, des niveaux et des primes, l'attribution de flairs, l'annuaire des AMA et un jeu.
