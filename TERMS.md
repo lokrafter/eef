@@ -2,7 +2,7 @@
 
 **Application :** EEF Apps (application Reddit/Devvit de la communauté r/EntreprendreEnFrance)
 **Éditeur :** l'équipe de modération de r/EntreprendreEnFrance
-**Dernière mise à jour :** 24 novembre 2026
+**Dernière mise à jour :** 29 novembre 2026
 
 ## 1. Objet
 
@@ -17,7 +17,7 @@ En utilisant l'application, vous acceptez les présentes conditions ainsi que le
 L'application propose des fonctionnalités communautaires :
 
 - **les quêtes :** un post au flair « Que devrais-je faire ? » devient une quête ; les membres y proposent des pistes, et l'auteur retient celles qui l'ont aidé à la clôture ;
-- **les projets :** l'historique des posts et des quêtes de chaque membre, avec le nom et le logo de sa boîte et le stade de son projet, et les news qu'il partage ;
+- **la vitrine des projets :** la page de chaque projet d'un membre (nom, logo, description, stade déclaré), son parcours (quêtes, pitchs, présentations, étapes franchies), ses actualités, ses soutiens et les membres qui l'ont aidé ; un membre peut porter plusieurs projets, inviter des cofondateurs, clôturer un projet (il rejoint les projets archivés), le masquer ou le supprimer ;
 - **les sondages et études de marché ;**
 - **le profil du membre ;**
 - des classements d'activité, des points, des niveaux et des primes, l'attribution de flairs, l'annuaire des AMA et un jeu.
@@ -26,24 +26,27 @@ L'application propose des fonctionnalités communautaires :
 
 Les points, niveaux, primes et classements sont fournis à titre **informatif et ludique**. Ils n'ont aucune valeur monétaire, ne peuvent être ni échangés ni vendus, et ne constituent ni un classement officiel ni une évaluation professionnelle des personnes ou des entreprises mentionnées. Les primes d'une quête sont créées par l'application et partagées entre les pistes retenues. Pour éviter les abus, un même membre ne peut pas recevoir plus de 2 primes du même auteur sur 30 jours.
 
+Le bouton « Soutenir » est un encouragement : il n'implique ni paiement, ni engagement, ni recommandation du projet par l'équipe de modération.
+
 ## 5. Contenus publiés par les membres
 
-- Une piste est publiée en commentaire sous la quête, au nom du membre. Un sondage est publié en commentaire sous le post des études de marché, au nom de son auteur. Une news est publiée en post sur le subreddit, au nom du membre, avec le flair « Build in public ».
+- Une piste est publiée en commentaire sous la quête, au nom du membre. Un sondage est publié en commentaire sous le post des études de marché, au nom de son auteur. Une actualité publiée l'est en post sur le subreddit, au nom du membre, avec le flair « Build in public ».
+- Un membre ne présente que les projets qu'il porte. Les étapes, actualités, descriptions, logos et photos qu'il ajoute à un projet s'affichent sur sa page ; tout membre peut signaler aux modérateurs un contenu saisi dans l'app.
 - Le membre reste responsable de ce qu'il écrit ou envoie (texte, logo, image), qui doit respecter les règles du subreddit et de Reddit.
 - En votant à un sondage, le membre accepte que l'auteur du sondage et les modérateurs puissent exporter sa réponse avec son pseudo, son secteur, ses compétences et sa région.
 - Les champs préremplis du profil sont des suggestions issues d'une analyse automatique : le membre les vérifie avant de les enregistrer.
 
 ## 6. Modération
 
-L'équipe de modération peut, à tout moment et sans préavis : ajuster ou réinitialiser des scores, exclure un compte des classements, masquer un profil, clôturer ou archiver une quête, ou retirer du contenu, notamment en cas d'abus ou de demande légitime.
+L'équipe de modération peut, à tout moment et sans préavis : ajuster ou réinitialiser des scores, exclure un compte des classements, masquer un profil ou un projet, ajouter ou retirer une étape d'un projet (une étape ajoutée par l'équipe porte la mention « ajoutée avec l'équipe du sub »), réactiver un projet clôturé, clôturer ou archiver une quête, ou retirer du contenu, notamment après un signalement, en cas d'abus ou de demande légitime.
 
 ## 7. Propriété des contenus
 
-Les contenus (posts, commentaires, pistes, sondages, news, logos et images) restent la propriété de leurs auteurs et demeurent soumis aux conditions de Reddit. L'application les agrège et les présente.
+Les contenus (posts, commentaires, pistes, pitchs, sondages, étapes, actualités, logos et images) restent la propriété de leurs auteurs et demeurent soumis aux conditions de Reddit. L'application les agrège et les présente.
 
 ## 8. Absence de garantie
 
-L'application est fournie « en l'état », sans garantie de disponibilité, d'exactitude ou d'absence d'erreur. Les analyses automatisées (IA) peuvent comporter des imprécisions. Les pistes et réponses proposées par les membres ne sont pas des conseils professionnels.
+L'application est fournie « en l'état », sans garantie de disponibilité, d'exactitude ou d'absence d'erreur. Les analyses automatisées (IA) peuvent comporter des imprécisions, notamment les noms et descriptions de projets tirés des messages publics : le porteur les corrige dans son profil. Les pistes et réponses proposées par les membres ne sont pas des conseils professionnels.
 
 ## 9. Limitation de responsabilité
 
