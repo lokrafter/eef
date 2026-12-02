@@ -2,7 +2,7 @@
 
 **Application :** EEF Apps (application Reddit/Devvit de la communauté r/EntreprendreEnFrance)
 **Responsable :** l'équipe de modération de r/EntreprendreEnFrance
-**Dernière mise à jour :** 30 novembre 2026
+**Dernière mise à jour :** 2 décembre 2026
 
 ## 1. Données traitées
 
@@ -28,7 +28,7 @@ L'application traite 2 types de données.
 - **les signalements :** le contenu signalé (texte saisi dans l'app), la raison choisie et le pseudo du membre qui signale sont transmis aux modérateurs par modmail ; l'auteur du contenu ne voit pas qui l'a signalé ;
 - **les sondages :** la question et les réponses sont publiées en commentaire sous le post des études de marché, au nom de l'auteur. Le vote de chaque membre est enregistré avec son pseudo, pour empêcher les votes multiples ;
 - **l'activité dans l'app :** points, niveaux, primes, parties du jeu, et le nombre de participations de chaque membre depuis le lancement (posts, commentaires, pistes et votes), qui sert aux statistiques de la communauté ;
-- **le suivi des clics :** les boutons utilisés, avec le pseudo et l'heure, pour améliorer l'app. Ce journal est effacé au bout de 60 jours.
+- **le suivi des clics :** les boutons utilisés, avec le pseudo et l'heure, pour améliorer l'app. Le journal note aussi, avec le pseudo et l'heure, les quêtes et les pistes publiées sur le subreddit, y compris les pistes laissées directement en commentaire sur Reddit, et le moment où un post retenu par les modérateurs devient visible. Ce journal est effacé au bout de 60 jours.
 
 L'application **ne collecte pas** d'adresse e-mail, de mot de passe, de coordonnées bancaires, de données de localisation précise, ni aucune donnée sensible. Elle n'utilise pas de cookie publicitaire ni de traceur.
 
