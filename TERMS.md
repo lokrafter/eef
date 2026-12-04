@@ -2,7 +2,7 @@
 
 **Application :** EEF Apps (application Reddit/Devvit de la communauté r/EntreprendreEnFrance)
 **Éditeur :** l'équipe de modération de r/EntreprendreEnFrance
-**Dernière mise à jour :** 30 novembre 2026
+**Dernière mise à jour :** 4 décembre 2026
 
 ## 1. Objet
 
@@ -18,6 +18,7 @@ L'application propose des fonctionnalités communautaires :
 
 - **les quêtes :** un post au flair « Que devrais-je faire ? » devient une quête ; les membres y proposent des pistes, et l'auteur retient celles qui l'ont aidé à la clôture ;
 - **la vitrine des projets :** la page de chaque projet d'un membre (nom, logo, description, stade déclaré), son parcours (quêtes, pitchs, présentations, étapes franchies), ses actualités, ses soutiens et les membres qui l'ont aidé ; un membre peut porter plusieurs projets, inviter des cofondateurs, clôturer un projet (il rejoint les projets archivés), le masquer ou le supprimer ; l'auteur d'une quête qui n'a pas encore nommé son projet a une page provisoire « Le projet de u/pseudo », qu'il nomme quand il le souhaite ;
+- **la base de connaissance :** les problèmes rencontrés par les entrepreneurs du subreddit et les solutions qu'ils ont choisies, avec leurs histoires (quête, décision, conseil qui a aidé). L'auteur d'une quête propose son problème et sa solution à la clôture ; les modérateurs classent chaque histoire avant de la publier. La base reprend aussi des quêtes publiées sur le subreddit avant l'app et la suite que leur auteur a donnée en public ;
 - **les sondages et études de marché ;**
 - **le profil du membre ;**
 - des classements d'activité, des points, des niveaux et des primes, l'attribution de flairs, l'annuaire des AMA et un jeu.
@@ -38,7 +39,7 @@ Le bouton « Soutenir » est un encouragement : il n'implique ni paiement, ni en
 
 ## 6. Modération
 
-L'équipe de modération peut, à tout moment et sans préavis : ajuster ou réinitialiser des scores, exclure un compte des classements, masquer un profil ou un projet, ajouter ou retirer une étape d'un projet (une étape ajoutée par l'équipe porte la mention « ajoutée avec l'équipe du sub »), réactiver un projet clôturé, clôturer ou archiver une quête, ou retirer du contenu, notamment après un signalement, en cas d'abus ou de demande légitime.
+L'équipe de modération peut, à tout moment et sans préavis : ajuster ou réinitialiser des scores, exclure un compte des classements, masquer un profil ou un projet, ajouter ou retirer une étape d'un projet (une étape ajoutée par l'équipe porte la mention « ajoutée avec l'équipe du sub »), réactiver un projet clôturé, clôturer ou archiver une quête, classer, reclasser ou retirer une histoire de la base de connaissance, ou retirer du contenu, notamment après un signalement, en cas d'abus ou de demande légitime.
 
 ## 7. Propriété des contenus
 
@@ -46,11 +47,11 @@ Les contenus (posts, commentaires, pistes, pitchs, sondages, étapes, actualité
 
 ## 8. Absence de garantie
 
-L'application est fournie « en l'état », sans garantie de disponibilité, d'exactitude ou d'absence d'erreur. Les analyses automatisées (IA) peuvent comporter des imprécisions, notamment les noms et descriptions de projets tirés des messages publics : le porteur les corrige dans son profil. Les pistes et réponses proposées par les membres ne sont pas des conseils professionnels.
+L'application est fournie « en l'état », sans garantie de disponibilité, d'exactitude ou d'absence d'erreur. Les analyses automatisées (IA) peuvent comporter des imprécisions, notamment les noms et descriptions de projets tirés des messages publics (le porteur les corrige dans son profil) et les suites des quêtes d'avant l'app (l'auteur peut demander leur correction ou leur retrait aux modérateurs). Les pistes, les réponses proposées par les membres et les solutions de la base de connaissance ne sont pas des conseils professionnels.
 
 ## 9. Limitation de responsabilité
 
-Dans les limites permises par la loi, l'éditeur ne saurait être tenu responsable des dommages résultant de l'utilisation ou de l'indisponibilité de l'application, ni des décisions prises sur la base des pistes, sondages ou contenus publiés par les membres.
+Dans les limites permises par la loi, l'éditeur ne saurait être tenu responsable des dommages résultant de l'utilisation ou de l'indisponibilité de l'application, ni des décisions prises sur la base des pistes, sondages, histoires de la base de connaissance ou contenus publiés par les membres.
 
 ## 10. Modifications
 
